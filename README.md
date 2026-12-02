@@ -3,7 +3,7 @@
 # SWAP-INR: Implicit Neural Representation with Switchable Attention Paths for Time-varying Multivariate Scientific Data Compression
 
 **Accepted at WACV 2027**  
-**Paper:** Coming soon
+**Paper:** [arXiv:2611.04423](https://arxiv.org/abs/2611.04423)
 
 </div>
 
